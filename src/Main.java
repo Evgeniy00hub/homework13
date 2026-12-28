@@ -42,6 +42,5 @@ public class Main {
         // Сравниваем объекты класса Order
         System.out.println(order1.equals(order2));
         System.out.println(order3.equals(order4));
-
     }
 }

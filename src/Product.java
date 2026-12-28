@@ -17,8 +17,9 @@ public class Product {
     String category;
 
     // переопределим toString
+    @Override
     public String toString() {
-        return ("Товар [артикул = " + id + ", название = " + name + ", цена = " + price + ", категория = " + category + "]");
+        return "Товар [артикул = " + id + ", название = " + name + ", цена = " + price + ", категория = " + category + "]";
     }
 
     // 2. Реализуем сравнение товаров.
@@ -30,7 +31,7 @@ public class Product {
             return false;
         }
         Product product = (Product) o;
-        return category == product.category && Objects.equals(id, product.id);
+        return id == product.id && Objects.equals(category, product.category);
 
     }
 }

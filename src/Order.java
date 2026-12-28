@@ -19,13 +19,14 @@ public class Order {
     }
 
     // Реализуем метод equals для сравнения объектов order
+    @Override
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) {
             return false;
         }
         Order order = (Order) o;
-        return customer == order.customer && Objects.equals(basket, order.basket);
+        return Objects.equals(customer, order.customer) && Arrays.equals(basket, order.basket);
     }
 
 }
